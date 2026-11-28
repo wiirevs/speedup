@@ -10,7 +10,7 @@ Get `speedup.zip` from [Releases](../../releases/latest).
 
 ## Bring your own ROMs
 
-WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as MAME's `speedup` set, dumped from a board you own.
+WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as MAME's `speedup` set, dumped from a board you own. [ROMS.md](ROMS.md) lists them with their checksums.
 
 ## Install
 
